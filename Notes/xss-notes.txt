@@ -1,0 +1,43 @@
+
+Cross Site Scripting (XXS)
+
+Definition: Cross Site Scripting (XXS) is a web application vulnerability that allows attackers to inject malicious JavaScript into web pages viewed by other users.
+
+Types: 
+- Stored XSS
+- Reflected XSS
+- DOM-based XSS
+
+Practical:
+Target: DVWA Stored XSS
+Security Level: Low 
+
+Payload used:
+<script>alert('XSS')</script>
+
+
+Observation:
+The JavaScript payload was stored and executed succesfully when the page was loaded.
+
+
+Pervention:
+- Validate and sanitize user input.
+- Encode output bfore displaying it.
+- Usw Content Security policy (CSP)
+
+
+Reflected XSS Practical 
+
+Target: DVVWA Reflected XSS
+Security Level: Low
+
+Payload: <script>alert('Reflected XSS')</script>
+
+Observation: the JavaScript payload executed immediately after submitting the request. The payload was not sorted on the server.
+
+Pervention:
+-Validate user input
+-Encode output
+-Use Content Security Policy (CSP).
+
+

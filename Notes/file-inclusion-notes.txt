@@ -1,0 +1,19 @@
+File Inclusion
+
+Definition:
+File Inclusion is a web vulnerability that allows an application to include unintended files.
+
+Types:
+- Local File Inclusion (LFI)
+- Remote File Inclusion (RFI)
+
+Impact:
+- Read sensitive files.
+- Execute malicious code (in vulnerable applications).
+- Gain unauthorized access.
+
+Prevention:
+- Validate user input.
+- Avoid dynamic file inclusion.
+- Use whitelists.
+- Keep software updated.

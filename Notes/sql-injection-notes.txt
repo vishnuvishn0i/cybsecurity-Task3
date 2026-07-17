@@ -1,0 +1,31 @@
+SQL Injection (SQLi)
+
+SQL Injection is a web security vulnerabiliuty that allows an attacker to interfere with the queries an application makes to its database.
+
+Purpose:
+- Retrive unauthorized data.
+- Bypass login authentication.
+- Modify or delete database records.
+
+Prevention:
+- Use prepared statements.
+- Validate user input.
+- Use parameterized queries.
+
+Practical Demonstration
+
+Target: DVWA SQL Injection Module
+Security Level: Low
+
+Normal Input: 1
+
+SQL Injection Payload: 1' OR '1'='1
+
+Observation: The application returned multiple records,demosntrating an SQL Injection vulnerability.
+
+Mitigation:
+- Prepared statements
+- Parameterized Queries
+- Input Validation 
+- Least Privilege Database Accounts
+

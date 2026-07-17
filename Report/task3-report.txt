@@ -1,0 +1,54 @@
+Task 3 - Web Application Security
+
+Name: Vishnu
+Platform: ApexPlanet Internship
+Lab Environment:
+- Kali Linux
+- Metasploitable2
+- DVWA
+- Burp Suite Community Edition
+
+Objectives:
+- Understand common web application vulnerabilities.
+- Perform security testing in a controlled lab.
+- Learn secure development practices.
+
+Tasks Performed:
+
+1. SQL Injection
+- Tested normal input.
+- Demonstrated SQL Injection in DVWA.
+- Learned prevention using parameterized queries.
+
+2. Stored XSS
+- Executed JavaScript payload.
+- Observed stored script execution.
+- Studied output encoding and input validation.
+
+3. Reflected XSS
+- Demonstrated reflected JavaScript execution.
+- Learned mitigation techniques.
+
+4. CSRF
+- Changed DVWA password in the lab.
+- Understood Cross-Site Request Forgery attacks.
+
+5. Burp Suite
+- Intercepted HTTP requests.
+- Examined request headers.
+- Learned Proxy and Intercept features.
+
+6. File Inclusion
+- Studied Local File Inclusion (LFI).
+- Studied Remote File Inclusion (RFI).
+- Learned secure coding practices.
+
+Tools Used:
+- Kali Linux
+- DVWA
+- Burp Suite
+- Firefox
+- Nmap
+
+Conclusion:
+Task-3 was successfully completed in a controlled laboratory environment. Practical demonstrations were performed only on DVWA running inside the local lab. Knowledge about common web vulnerabilities and their mitigations was gained.
